@@ -48,7 +48,7 @@ Heart:
 Meet new and interesting dogs nearby.
 
 Easy to use.
-So easy to use, even your dog could do it.
+So easy to use, even your dog could do it .
 
 Elite Clientele.
 We have all the dogs, the greatest dogs.
